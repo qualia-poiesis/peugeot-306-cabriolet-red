@@ -1,0 +1,12 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://qualia.poiesis.org/entities/peugeot-306-cabriolet-red> a poiesis:PassengerVehicle ;
+    dct:title "Peugeot 306 Cabriolet metallic crimson open top" ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/peugeot-306-cabriolet-red#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/peugeot-306-cabriolet-red#socket-stocking-aref> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/peugeot-306-cabriolet-red#socket_driver_tim_v4> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/peugeot-306-cabriolet-red#socket_passenger_buddy> ;
+    poiesis:curbMassKg "1210.0"^^xsd:decimal ;
+    poiesis:groundContact "tyre_y_0" .

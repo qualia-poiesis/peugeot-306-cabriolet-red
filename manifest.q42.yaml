@@ -1,0 +1,29 @@
+schema: "yaml-ld-q42/v2"
+"@id": "https://qualia.poiesis.org/entities/peugeot-306-cabriolet-red"
+"@type": "HypermediaAssetManifest"
+name: "peugeot-306-cabriolet-red"
+slug: "peugeot-306-cabriolet-red"
+title: "Peugeot 306 Cabriolet metallic crimson open top"
+domain: "made_world"
+fiction: true
+export_ai_tools: true
+dcterms:title: "Peugeot 306 Cabriolet metallic crimson open top"
+dcterms:creator: "Timothy Charles Holborn"
+dcterms:license: "CC-BY-NC-ND-4.0"
+human_rights_governance:
+  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  moral_rights_protected: true
+computational_strata:
+  L0: "continuum_tyre_contact_and_material_m64"
+  L1: "skl2_articulated_joint_tree"
+  L2: "tyre_squash_and_suspension_sag_mrp1"
+  L3: "paint_glass_rubber_metal_bsdf"
+  L4: "cabin_service_and_lighting_layer"
+  L5: "driver_companion_and_aref_socket_graph"
+  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_emf_coupling"
+artifacts:
+  hmc: "dist/peugeot-306-cabriolet-red.hmc"
+  primary_10d: "dist/peugeot-306-cabriolet-red-pbr.10d"
+  gtop_q42: "dist/peugeot-306-cabriolet-red-gtop.q42"
+  index_q42: "dist/index.q42"
+  artefact_q42: "dist/artefact.q42"

@@ -1,0 +1,14 @@
+{
+  "schema": "ecopunk.model-completion-claims/v1",
+  "subject_id": "urn:qualia:asset:peugeot-306-cabriolet-red",
+  "work_packet": "TW-02",
+  "title": "Peugeot 306 Cabriolet metallic crimson open top",
+  "enforcement_mode": "advisory",
+  "human_review_status": "unreviewed_publish_as_is",
+  "promoted_by_did": null,
+  "non_violent": true,
+  "open_obligations": [
+    "Human visual review of native previews remains open.",
+    "No natural-person identifier is asserted."
+  ]
+}

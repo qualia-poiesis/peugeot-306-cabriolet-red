@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "peugeot-306-cabriolet-red",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/peugeot-306-cabriolet-red",
+  "entry_source": "source/peugeot-306-cabriolet-red.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
